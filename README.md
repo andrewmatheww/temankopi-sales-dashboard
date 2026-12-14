@@ -1,7 +1,7 @@
 # TemanKopi Sales & Payments Performance Dashboard
 
-**Tools:** PostgreSQL (SQL) · Tableau Public · Excel
-**Dashboard:** [Tableau Public link — add after publishing]
+**Tools:** PostgreSQL (SQL) · Looker Studio · Google Sheets
+**Dashboard:** [Looker Studio link — add after publishing]
 **Author:** Andrew Mathew
 
 <!-- Add after publishing: ![Dashboard preview](images/dashboard.png) -->
@@ -31,7 +31,7 @@ Revenue is defined as `SUM(total_amount)` of orders with `status = 'completed'`.
 | 1. Data quality | Ran 6 checks on totals, order lines, prices, launch dates and customer segments before analysis | [`sql/03_data_quality_checks.sql`](sql/03_data_quality_checks.sql) |
 | 2. Analysis | Wrote KPI queries with JOINs, CTEs, `FILTER`, and window functions (`LAG`, `SUM() OVER`) | [`sql/02_kpis_and_insights.sql`](sql/02_kpis_and_insights.sql) |
 | 3. Modeling | Built two analysis-ready tables (order level and order-line level) and removed personal columns | [`sql/01_export_dashboard_data.sql`](sql/01_export_dashboard_data.sql) |
-| 4. Dashboard | Built an interactive Tableau dashboard with KPI tiles, trend, payment mix, location and data quality views | [`TABLEAU_BUILD_GUIDE.md`](TABLEAU_BUILD_GUIDE.md) |
+| 4. Dashboard | Built an interactive Looker Studio dashboard with KPI tiles, trend, payment mix, location and data quality views | [`LOOKER_STUDIO_BUILD_GUIDE.md`](LOOKER_STUDIO_BUILD_GUIDE.md) |
 
 ## Key insights
 
@@ -56,11 +56,11 @@ Two issues were flagged:
 
 ## Skills shown
 
-SQL (JOIN, CTE, CASE, aggregate and `FILTER` clauses, window functions) · data quality validation · KPI design · data visualization and dashboard design in Tableau · turning analysis into business recommendations.
+SQL (JOIN, CTE, CASE, aggregate and `FILTER` clauses, window functions) · data quality validation · KPI design · data visualization and dashboard design in Looker Studio · turning analysis into business recommendations.
 
 ## How to reproduce
 
 1. Load `temankopi.sql` into a PostgreSQL database named `TemanKopi`.
 2. Run `sql/03_data_quality_checks.sql` and `sql/02_kpis_and_insights.sql`.
 3. Export the two queries in `sql/01_export_dashboard_data.sql` to `data/tk_orders.csv` and `data/tk_order_items.csv` (already included).
-4. Follow `TABLEAU_BUILD_GUIDE.md` to build the dashboard in Tableau Public.
+4. Follow `LOOKER_STUDIO_BUILD_GUIDE.md` to build the dashboard in Looker Studio.

@@ -1,6 +1,6 @@
 -- =========================================================
 -- TemanKopi Sales & Payments Dashboard
--- 01  Build the two analysis-ready tables used by Tableau
+-- 01  Build the two analysis-ready tables used by the Looker Studio dashboard
 -- Database: PostgreSQL (TemanKopi). Read-only: SELECTs only.
 -- Personal columns (names, email, phone) are left out on purpose.
 -- =========================================================
