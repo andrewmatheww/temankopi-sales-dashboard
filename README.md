@@ -64,3 +64,6 @@ SQL (JOIN, CTE, CASE, aggregate and `FILTER` clauses, window functions) · data 
 2. Run `sql/03_data_quality_checks.sql` and `sql/02_kpis_and_insights.sql`.
 3. Export the two queries in `sql/01_export_dashboard_data.sql` to `data/tk_orders.csv` and `data/tk_order_items.csv` (already included).
 4. Follow `LOOKER_STUDIO_BUILD_GUIDE.md` to build the dashboard in Looker Studio.
+
+## Final Result
+The final result can be accessed throught this link : https://datastudio.google.com/reporting/24b75841-e35a-41f4-b64b-9366920fa9c2<img width="914" height="736" alt="image:dashboards" src="https://github.com/user-attachments/assets/53faf6d2-f582-402b-b361-439833335539" />
